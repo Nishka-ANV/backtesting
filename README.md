@@ -19,3 +19,12 @@ Recreate it with uv (~/.local/bin/uv):
 
     ~/.local/bin/uv venv --python 3.12 ~/.venvs/backtester
     ~/.local/bin/uv pip install --python ~/.venvs/backtester/bin/python -r requirements.txt
+
+## Contract lists (ERP masters)
+
+    python scripts/build_contracts.py 2026-12
+
+Downloads NSE F&O contract masters from the ERP (configs/erp.json; token from $ERP_AUTH_TOKEN
+or the token file) into /Volumes/MySSD/nishka/masters, then writes every live NIFTY and
+BANKNIFTY future and option per trading day to /Volumes/MySSD/nishka/contracts/YYYYMM/.
+The master dated D is used for the next session; weekdays with no master are holidays.

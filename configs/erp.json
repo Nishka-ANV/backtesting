@@ -1,0 +1,16 @@
+{
+  "_comment": "ERP file service used to download the daily NSE F&O contract master. No secret in this file: the auth token is read from the env var named in token_env or, failing that, from token_file.",
+  "url": "http://192.168.102.166:2060/v1/file-content?api_type=erp",
+  "outer": "Common",
+  "segment": "FO",
+  "path": "",
+  "filename_template": "NSE_FO_contract_{date:%d%m%Y}.csv.gz",
+  "timeout_seconds": 30,
+  "token_env": "ERP_AUTH_TOKEN",
+  "token_file": "~/.config/spike_live/erp_token",
+  "masters_dir": "/Volumes/MySSD/nishka/masters",
+  "contracts_dir": "/Volumes/MySSD/nishka/contracts",
+  "symbols": ["NIFTY", "BANKNIFTY"],
+  "master_lag_days": 1,
+  "master_lookback_days": 7
+}
