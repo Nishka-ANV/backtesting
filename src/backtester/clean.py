@@ -11,7 +11,7 @@ Output:
     clean_dir/<day>/report.txt
 
 Rules (agreed defaults, numbered as in the proposal)
-    1. session      keep 09:15:00 <= timestamp <= 15:30:00
+    1. session      keep 09:15:00 <= timestamp <= 15:40:00
     2. types        timestamps, dates, floats and ints; empty cells -> NULL
     3. slim         options: drop the fut_* book repeated on every option row (it is in the futures file);
                     keep spot / spot_time
@@ -39,7 +39,7 @@ from .data import load_paths
 
 CLEAN_VERSION = "clean_v1"
 SESSION_START = "09:15:00"
-SESSION_END = "15:30:00"
+SESSION_END = "15:40:00"
 GAP_SECONDS = 2.0
 LEVELS = 5
 
