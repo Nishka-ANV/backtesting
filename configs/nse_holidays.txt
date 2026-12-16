@@ -1,0 +1,4 @@
+# NSE trading holidays confirmed by the owner (one YYYY-MM-DD per line)
+# use: python scripts/build_contracts.py 2026-11 --holidays configs/nse_holidays.txt
+2026-11-10
+2026-11-24
