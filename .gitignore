@@ -1,0 +1,16 @@
+# macOS / exFAT metadata
+._*
+.DS_Store
+.Spotlight-V100
+.Trashes
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# data and outputs never go in git
+data/
+results/
+*.parquet
+*.csv
+*.log
